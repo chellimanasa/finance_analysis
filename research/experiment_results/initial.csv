@@ -1,0 +1,6 @@
+mode,model,precision,recall,f1,fpr,ms,tn,fp,fn,tp
+Pooled,Isolation Forest,0.1563,0.8308,0.2631,0.6748,0.0581,281,583,22,108
+Personal fixed,Isolation Forest,0.2415,0.4923,0.3241,0.2326,0.0593,663,201,66,64
+Adaptive,Isolation Forest,0.2733,0.3385,0.3024,0.1354,0.0595,747,117,86,44
+Adaptive,LOF,0.1481,0.8769,0.2533,0.7593,0.0195,208,656,16,114
+Adaptive,One-Class SVM,0.1329,0.9077,0.2318,0.8912,0.0154,94,770,12,118

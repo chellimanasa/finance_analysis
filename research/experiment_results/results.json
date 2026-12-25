@@ -1,0 +1,128 @@
+{
+  "results": [
+    {
+      "mode": "Generic",
+      "model": "Isolation Forest",
+      "precision": 0.1667,
+      "recall": 0.3923,
+      "f1": 0.2339,
+      "fpr": 0.2951,
+      "ms": 0.0584,
+      "tn": 609,
+      "fp": 255,
+      "fn": 79,
+      "tp": 51
+    },
+    {
+      "mode": "Pooled",
+      "model": "Isolation Forest",
+      "precision": 0.1688,
+      "recall": 0.8154,
+      "f1": 0.2797,
+      "fpr": 0.6042,
+      "ms": 0.0569,
+      "tn": 342,
+      "fp": 522,
+      "fn": 24,
+      "tp": 106
+    },
+    {
+      "mode": "Personal fixed",
+      "model": "Isolation Forest",
+      "precision": 0.2556,
+      "recall": 0.5231,
+      "f1": 0.3434,
+      "fpr": 0.2292,
+      "ms": 0.0686,
+      "tn": 666,
+      "fp": 198,
+      "fn": 62,
+      "tp": 68
+    },
+    {
+      "mode": "Adaptive",
+      "model": "Isolation Forest",
+      "precision": 0.3465,
+      "recall": 0.3385,
+      "f1": 0.3424,
+      "fpr": 0.0961,
+      "ms": 0.0619,
+      "tn": 781,
+      "fp": 83,
+      "fn": 86,
+      "tp": 44
+    },
+    {
+      "mode": "Adaptive",
+      "model": "LOF",
+      "precision": 0.1478,
+      "recall": 0.8846,
+      "f1": 0.2533,
+      "fpr": 0.7674,
+      "ms": 0.0211,
+      "tn": 201,
+      "fp": 663,
+      "fn": 15,
+      "tp": 115
+    },
+    {
+      "mode": "Adaptive",
+      "model": "One-Class SVM",
+      "precision": 0.1337,
+      "recall": 0.9154,
+      "f1": 0.2333,
+      "fpr": 0.8924,
+      "ms": 0.0159,
+      "tn": 93,
+      "fp": 771,
+      "fn": 11,
+      "tp": 119
+    }
+  ],
+  "retail": [
+    {
+      "user": 0,
+      "n": 119,
+      "alerts": 2
+    },
+    {
+      "user": 1,
+      "n": 7,
+      "alerts": 1
+    },
+    {
+      "user": 2,
+      "n": 3,
+      "alerts": 0
+    },
+    {
+      "user": 3,
+      "n": 111,
+      "alerts": 65
+    },
+    {
+      "user": 4,
+      "n": 34,
+      "alerts": 14
+    }
+  ],
+  "agreement": 0.7323,
+  "alerts": 127,
+  "importance": {
+    "Amount": 0.34537918749336405,
+    "Category = Entertainment": 0.3448461615275158,
+    "Month cosine": 0.2869354660964202,
+    "Category = Health": 0.2626815184054798,
+    "Category ratio": 0.24685363609995853,
+    "Category = Groceries": 0.2325403073471792,
+    "Category = Shopping": 0.2285228039161228,
+    "Category mean": 0.22564540269583178,
+    "Month sine": 0.17389222528054285,
+    "Prior 7-day count": 0.17368104417399452,
+    "Weekday": 0.15440136083540118,
+    "Prior mean": 0.1533022386318313,
+    "Category = Transport": 0.08462947473338157,
+    "Category = Food": 0.0793106558724719,
+    "Prior category share": 0.06634541107776584
+  }
+}
