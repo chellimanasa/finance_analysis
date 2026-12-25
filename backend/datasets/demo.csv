@@ -1,0 +1,217 @@
+date,amount,category,merchant,payment,location
+2025-01-02,3709.75,Shopping,Myntra,UPI,Hyderabad
+2025-01-02,602.23,Entertainment,PVR,Cash,Hyderabad
+2025-01-03,164.45,Transport,Metro,Cash,Hyderabad
+2025-01-05,673.57,Entertainment,PVR,UPI,Hyderabad
+2025-01-06,418.41,Entertainment,PVR,Card,Hyderabad
+2025-01-09,875.26,Entertainment,PVR,Card,Hyderabad
+2025-01-13,2274.29,Shopping,Myntra,Cash,Hyderabad
+2025-01-14,1192.49,Groceries,Fresh Mart,Cash,Hyderabad
+2025-01-15,652.48,Entertainment,PVR,Card,Hyderabad
+2025-01-17,120.89,Transport,Metro,UPI,Hyderabad
+2025-01-18,1568.85,Groceries,Fresh Mart,Cash,Hyderabad
+2025-01-19,147.09,Transport,Metro,UPI,Hyderabad
+2025-01-22,848.72,Entertainment,PVR,UPI,Hyderabad
+2025-01-24,923.29,Groceries,Fresh Mart,Card,Hyderabad
+2025-01-25,328.68,Food,Tiffin House,UPI,Hyderabad
+2025-01-27,477.8,Entertainment,PVR,Cash,Hyderabad
+2025-01-27,157.8,Food,Tiffin House,UPI,Hyderabad
+2025-01-27,994.91,Entertainment,PVR,UPI,Hyderabad
+2025-01-28,169.15,Food,Tiffin House,UPI,Hyderabad
+2025-01-30,198.39,Transport,Metro,UPI,Hyderabad
+2025-02-01,775.58,Entertainment,PVR,UPI,Hyderabad
+2025-02-02,127.66,Food,Tiffin House,UPI,Hyderabad
+2025-02-03,2146.5,Shopping,Myntra,Card,Hyderabad
+2025-02-03,3079.91,Groceries,Fresh Mart,Card,Hyderabad
+2025-02-04,1559.38,Groceries,Fresh Mart,Card,Hyderabad
+2025-02-08,97.9,Transport,Metro,Card,Hyderabad
+2025-02-10,237.3,Transport,Metro,Card,Hyderabad
+2025-02-11,365.76,Entertainment,PVR,UPI,Hyderabad
+2025-02-13,529.18,Entertainment,PVR,Cash,Hyderabad
+2025-02-14,2233.35,Groceries,Fresh Mart,Cash,Hyderabad
+2025-02-17,188.95,Food,Tiffin House,Cash,Hyderabad
+2025-02-18,144.59,Transport,Metro,UPI,Hyderabad
+2025-02-22,728.13,Entertainment,PVR,Card,Hyderabad
+2025-02-24,1232.4,Groceries,Fresh Mart,UPI,Hyderabad
+2025-02-24,1076.32,Shopping,Myntra,Cash,Hyderabad
+2025-02-25,738.14,Groceries,Fresh Mart,UPI,Hyderabad
+2025-02-27,882.37,Groceries,Fresh Mart,Card,Hyderabad
+2025-03-02,147.91,Transport,Metro,UPI,Hyderabad
+2025-03-04,138.84,Transport,Metro,UPI,Hyderabad
+2025-03-06,208.08,Transport,Metro,UPI,Hyderabad
+2025-03-07,563.09,Entertainment,PVR,Cash,Hyderabad
+2025-03-09,308.56,Food,Tiffin House,Card,Hyderabad
+2025-03-09,693.22,Entertainment,PVR,UPI,Hyderabad
+2025-03-11,1265.93,Groceries,Fresh Mart,Cash,Hyderabad
+2025-03-12,457.69,Entertainment,PVR,UPI,Hyderabad
+2025-03-14,961.31,Groceries,Fresh Mart,Cash,Hyderabad
+2025-03-16,2106.19,Groceries,Fresh Mart,UPI,Hyderabad
+2025-03-17,132.62,Food,Tiffin House,Card,Hyderabad
+2025-03-19,628.25,Entertainment,PVR,Card,Hyderabad
+2025-03-22,3343.22,Shopping,Myntra,Cash,Hyderabad
+2025-03-27,645.76,Entertainment,PVR,Cash,Hyderabad
+2025-03-27,485.33,Groceries,Fresh Mart,UPI,Hyderabad
+2025-03-28,1325.19,Shopping,Myntra,Card,Hyderabad
+2025-03-30,110.42,Transport,Metro,UPI,Hyderabad
+2025-03-30,205.5,Food,Tiffin House,Card,Hyderabad
+2025-03-30,944.5,Entertainment,PVR,Card,Hyderabad
+2025-03-30,194.43,Food,Tiffin House,Cash,Hyderabad
+2025-03-31,1154.98,Entertainment,PVR,UPI,Hyderabad
+2025-03-31,3042.12,Shopping,Myntra,Cash,Hyderabad
+2025-04-01,1220.2,Health,Apollo,UPI,Hyderabad
+2025-04-02,1012.25,Groceries,Fresh Mart,UPI,Hyderabad
+2025-04-03,609.44,Entertainment,PVR,Card,Hyderabad
+2025-04-06,293.76,Food,Tiffin House,UPI,Hyderabad
+2025-04-08,654.31,Groceries,Fresh Mart,Cash,Hyderabad
+2025-04-09,170.24,Food,Tiffin House,Card,Hyderabad
+2025-04-11,1410.84,Groceries,Fresh Mart,Card,Hyderabad
+2025-04-12,520.51,Entertainment,PVR,Card,Hyderabad
+2025-04-14,1185.38,Groceries,Fresh Mart,Cash,Hyderabad
+2025-04-15,2239.84,Health,Apollo,Cash,Hyderabad
+2025-04-15,2796.38,Groceries,Fresh Mart,UPI,Hyderabad
+2025-04-16,689.11,Entertainment,PVR,UPI,Hyderabad
+2025-04-18,759.94,Entertainment,PVR,UPI,Hyderabad
+2025-04-20,168.4,Transport,Metro,Cash,Hyderabad
+2025-04-23,197.06,Food,Tiffin House,Cash,Hyderabad
+2025-04-24,69.62,Transport,Metro,Cash,Hyderabad
+2025-04-26,418.58,Entertainment,PVR,UPI,Hyderabad
+2025-04-27,133.21,Transport,Metro,UPI,Hyderabad
+2025-04-28,206.65,Transport,Metro,Cash,Hyderabad
+2025-05-02,470.39,Entertainment,PVR,UPI,Hyderabad
+2025-05-03,1944.43,Shopping,Myntra,UPI,Hyderabad
+2025-05-04,147.14,Transport,Metro,Card,Hyderabad
+2025-05-07,1595.66,Health,Apollo,Card,Hyderabad
+2025-05-07,531.27,Entertainment,PVR,Cash,Hyderabad
+2025-05-08,127.37,Transport,Metro,Cash,Hyderabad
+2025-05-08,110.33,Food,Tiffin House,UPI,Hyderabad
+2025-05-10,210.49,Food,Tiffin House,UPI,Hyderabad
+2025-05-12,1110.64,Health,Apollo,Cash,Hyderabad
+2025-05-13,271.81,Food,Tiffin House,Card,Hyderabad
+2025-05-14,482.2,Entertainment,PVR,Cash,Hyderabad
+2025-05-16,158.39,Transport,Metro,Cash,Hyderabad
+2025-05-18,1557.74,Shopping,Myntra,Card,Hyderabad
+2025-05-20,802.24,Entertainment,PVR,UPI,Hyderabad
+2025-05-23,4118.97,Shopping,Myntra,Card,Hyderabad
+2025-05-25,561.1,Entertainment,PVR,Cash,Hyderabad
+2025-05-27,1797.41,Shopping,Myntra,UPI,Hyderabad
+2025-05-29,616.41,Entertainment,PVR,UPI,Hyderabad
+2025-05-29,517.66,Entertainment,PVR,Card,Hyderabad
+2025-05-29,239.52,Food,Tiffin House,Cash,Hyderabad
+2025-05-29,239.52,Food,Tiffin House,Cash,Hyderabad
+2025-05-29,239.52,Food,Tiffin House,Cash,Hyderabad
+2025-05-29,239.52,Food,Tiffin House,Cash,Hyderabad
+2025-05-31,645.31,Entertainment,PVR,Cash,Hyderabad
+2025-06-01,177.75,Food,Tiffin House,Cash,Hyderabad
+2025-06-04,637.13,Entertainment,PVR,Cash,Hyderabad
+2025-06-04,1374.21,Groceries,Fresh Mart,Card,Hyderabad
+2025-06-05,191.7,Transport,Metro,Cash,Hyderabad
+2025-06-05,170.2,Food,Tiffin House,Card,Hyderabad
+2025-06-06,6.05,Transport,Metro,UPI,Hyderabad
+2025-06-08,3194.0,Shopping,Myntra,Card,Hyderabad
+2025-06-08,190.6,Transport,Metro,Card,Hyderabad
+2025-06-08,706.2,Entertainment,PVR,Cash,Hyderabad
+2025-06-10,655.96,Entertainment,PVR,Cash,Hyderabad
+2025-06-11,170.87,Transport,Metro,Cash,Hyderabad
+2025-06-11,383.1,Entertainment,PVR,Cash,Hyderabad
+2025-06-13,826.58,Entertainment,PVR,Cash,Hyderabad
+2025-06-16,1069.14,Entertainment,PVR,Cash,Hyderabad
+2025-06-18,182.21,Transport,Metro,UPI,Hyderabad
+2025-06-19,178.7,Transport,Metro,Cash,Hyderabad
+2025-06-22,883.37,Entertainment,PVR,Cash,Hyderabad
+2025-06-25,259.73,Transport,Metro,Card,Hyderabad
+2025-06-27,458.18,Entertainment,PVR,Cash,Hyderabad
+2025-06-30,460.18,Entertainment,PVR,Cash,Hyderabad
+2025-07-01,119.95,Transport,Metro,Card,Hyderabad
+2025-07-02,146.2,Food,Tiffin House,UPI,Hyderabad
+2025-07-02,595.51,Entertainment,PVR,Cash,Hyderabad
+2025-07-04,224.11,Food,Tiffin House,Card,Hyderabad
+2025-07-08,574.27,Entertainment,PVR,UPI,Hyderabad
+2025-07-08,155.02,Food,Tiffin House,Card,Hyderabad
+2025-07-09,482.59,Entertainment,PVR,Cash,Hyderabad
+2025-07-12,734.3,Groceries,Fresh Mart,Cash,Hyderabad
+2025-07-12,734.3,Groceries,Fresh Mart,Cash,Hyderabad
+2025-07-12,734.3,Groceries,Fresh Mart,Cash,Hyderabad
+2025-07-12,734.3,Groceries,Fresh Mart,Cash,Hyderabad
+2025-07-12,516.98,Entertainment,PVR,Card,Hyderabad
+2025-07-12,167.45,Food,Tiffin House,Card,Hyderabad
+2025-07-14,167.3,Food,Tiffin House,UPI,Hyderabad
+2025-07-16,249.96,Transport,Metro,UPI,Hyderabad
+2025-07-16,439.9,Entertainment,PVR,UPI,Hyderabad
+2025-07-18,226.96,Food,Tiffin House,Cash,Hyderabad
+2025-07-20,637.37,Entertainment,PVR,UPI,Hyderabad
+2025-07-21,191.56,Food,Tiffin House,UPI,Hyderabad
+2025-07-21,589.85,Entertainment,PVR,Cash,Hyderabad
+2025-07-22,2618.08,Shopping,Myntra,UPI,Hyderabad
+2025-07-25,151.91,Transport,Metro,Card,Hyderabad
+2025-07-25,1762.35,Groceries,Fresh Mart,Card,Hyderabad
+2025-07-28,677.12,Entertainment,PVR,UPI,Hyderabad
+2025-07-28,292.35,Transport,Metro,UPI,Hyderabad
+2025-07-31,1043.36,Entertainment,PVR,Cash,Hyderabad
+2025-08-01,432.4,Entertainment,PVR,UPI,Hyderabad
+2025-08-01,425.16,Entertainment,PVR,Card,Hyderabad
+2025-08-04,1031.75,Health,Apollo,UPI,Hyderabad
+2025-08-04,1031.75,Health,Apollo,UPI,Hyderabad
+2025-08-04,1031.75,Health,Apollo,UPI,Hyderabad
+2025-08-04,1031.75,Health,Apollo,UPI,Hyderabad
+2025-08-07,1203.76,Entertainment,PVR,Cash,Hyderabad
+2025-08-08,2323.65,Shopping,Myntra,Card,Hyderabad
+2025-08-08,255.99,Transport,Metro,Card,Hyderabad
+2025-08-10,2458.27,Groceries,Fresh Mart,Card,Hyderabad
+2025-08-13,366.31,Entertainment,PVR,Cash,Hyderabad
+2025-08-16,99.75,Transport,Metro,Cash,Hyderabad
+2025-08-19,562.3,Entertainment,PVR,Card,Hyderabad
+2025-08-21,4225.65,Entertainment,PVR,UPI,Hyderabad
+2025-08-23,2388.32,Shopping,Myntra,UPI,Hyderabad
+2025-08-24,121.46,Transport,Metro,UPI,Hyderabad
+2025-08-25,1068.32,Entertainment,PVR,UPI,Hyderabad
+2025-08-25,1683.73,Groceries,Fresh Mart,Cash,Hyderabad
+2025-08-26,297.0,Food,Tiffin House,Cash,Hyderabad
+2025-08-27,252.51,Transport,Metro,Card,Hyderabad
+2025-08-31,440.19,Entertainment,PVR,UPI,Hyderabad
+2025-08-31,128.72,Transport,Metro,UPI,Hyderabad
+2025-09-01,253.56,Food,Tiffin House,Cash,Hyderabad
+2025-09-02,82.76,Transport,Metro,Cash,Hyderabad
+2025-09-04,534.12,Entertainment,PVR,UPI,Hyderabad
+2025-09-08,158.43,Transport,Metro,UPI,Hyderabad
+2025-09-10,6865.83,Entertainment,PVR,Cash,Hyderabad
+2025-09-10,1510.64,Groceries,Fresh Mart,Cash,Hyderabad
+2025-09-10,543.3,Entertainment,PVR,UPI,Hyderabad
+2025-09-14,97.02,Transport,Metro,Card,Hyderabad
+2025-09-16,3725.91,Entertainment,PVR,UPI,Hyderabad
+2025-09-18,913.99,Entertainment,PVR,Cash,Hyderabad
+2025-09-19,156.95,Transport,Metro,Card,Hyderabad
+2025-09-19,1203.7,Groceries,Fresh Mart,Cash,Hyderabad
+2025-09-22,520.23,Entertainment,PVR,Cash,Hyderabad
+2025-09-23,131.8,Transport,Metro,UPI,Hyderabad
+2025-09-24,1306.07,Groceries,Fresh Mart,Cash,Hyderabad
+2025-09-24,172.25,Food,Tiffin House,UPI,Hyderabad
+2025-09-27,179.36,Transport,Metro,UPI,Hyderabad
+2025-09-29,1192.69,Groceries,Fresh Mart,Cash,Hyderabad
+2025-09-29,999.15,Groceries,Fresh Mart,Card,Hyderabad
+2025-09-29,155.59,Transport,Metro,Cash,Hyderabad
+2025-09-30,165.14,Food,Tiffin House,Card,Hyderabad
+2025-10-02,681.67,Entertainment,PVR,Cash,Hyderabad
+2025-10-05,7413.25,Groceries,Fresh Mart,Card,Hyderabad
+2025-10-07,994.92,Entertainment,PVR,Cash,Hyderabad
+2025-10-07,240.56,Food,Tiffin House,Card,Hyderabad
+2025-10-08,879.42,Groceries,Fresh Mart,Card,Hyderabad
+2025-10-10,128.43,Food,Tiffin House,UPI,Hyderabad
+2025-10-10,403.64,Entertainment,PVR,UPI,Hyderabad
+2025-10-11,1187.8,Groceries,Fresh Mart,Card,Hyderabad
+2025-10-12,690.52,Entertainment,PVR,UPI,Hyderabad
+2025-10-14,935.37,Entertainment,PVR,UPI,Hyderabad
+2025-10-16,2055.21,Groceries,Fresh Mart,Card,Hyderabad
+2025-10-16,168.71,Transport,Metro,UPI,Hyderabad
+2025-10-16,1308.55,Groceries,Fresh Mart,Cash,Hyderabad
+2025-10-20,855.26,Food,Tiffin House,Card,Hyderabad
+2025-10-23,210.86,Food,Tiffin House,Cash,Hyderabad
+2025-10-24,1208.25,Entertainment,PVR,UPI,Hyderabad
+2025-10-27,2191.73,Health,Apollo,Card,Hyderabad
+2025-10-29,8343.04,Groceries,Fresh Mart,Cash,Hyderabad
+2025-10-30,2014.8,Groceries,Fresh Mart,Cash,Hyderabad
+2025-10-31,725.91,Entertainment,PVR,Card,Hyderabad
+2025-11-03,123.48,Transport,Metro,Cash,Hyderabad
+2025-11-03,163.6,Transport,Metro,Card,Hyderabad
+2025-11-04,867.92,Groceries,Fresh Mart,Cash,Hyderabad
+2025-11-06,451.26,Entertainment,PVR,Card,Hyderabad
+2025-11-10,1037.95,Entertainment,PVR,Card,Hyderabad
